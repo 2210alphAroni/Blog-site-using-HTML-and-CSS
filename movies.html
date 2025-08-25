@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movies List</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: pink;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .movies {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .movie {
+      overflow: hidden;
+      padding: 15px;
+    }
+    .movie img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .movie h2 {
+      margin: 10px 0 5px;
+      color: #444;
+    }
+    .movie p {
+      margin: 5px 0;
+      color: #666;
+    }
+
+/* Center only the button */
+a {
+  display: flex;
+  justify-content: center;   /* Center horizontally */
+  text-decoration: none;
+  margin-top: 20px;          /* Optional spacing from top */
+}
+
+/* Button styling */
+a button {
+  background-color: #4CAF50; 
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+a button:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+    
+  </style>
+</head>
+<body>
+  <h1>Movie Collection</h1>
+  <div class="movies">
+    
+    <!-- Movie 1 -->
+    <div class="movie">
+      <img src="Endgame_Poster_2.jpg" alt="Avengers Endgame">
+      <h2>Avengers: Endgame</h2>
+      <p><strong>Year:</strong> 2019</p>
+      <p><strong>Type:</strong> Action, Sci-Fi</p>
+      <p>After the devastating events of Infinity War, the Avengers assemble once more to reverse Thanos' actions and restore balance to the universe.</p>
+    </div>
+
+    <!-- Movie 2 -->
+    <div class="movie">
+      <img src="oefdD26aey8GPdx7Rm45PNncJdU-0-1000-0-1500-crop.jpg" alt="The Dark Knight">
+      <h2>The Dark Knight</h2>
+      <p><strong>Year:</strong> 2008</p>
+      <p><strong>Type:</strong> Action, Crime, Drama</p>
+      <p>Batman sets out to dismantle organized crime in Gotham, but finds himself challenged by a criminal mastermind known as the Joker.</p>
+    </div>
+
+    <!-- Movie 3 -->
+    <div class="movie">
+      <img src="The_Matrix_digital_release_cover.jpg" alt="The Matrix">
+      <h2>The Matrix</h2>
+      <p><strong>Year:</strong> 1999</p>
+      <p><strong>Type:</strong> Sci-Fi, Action</p>
+      <p>A computer hacker learns about the true nature of reality and his role in the war against its controllers.</p>
+    </div>
+
+    <!-- Movie 4 -->
+    <div class="movie">
+      <img src="images (4).jpeg" alt="Inception">
+      <h2>Inception</h2>
+      <p><strong>Year:</strong> 2010</p>
+      <p><strong>Type:</strong> Sci-Fi, Thriller</p>
+      <p>A thief who enters people's dreams to steal secrets is given a chance at redemption if he can successfully plant an idea in someone's mind.</p>
+    </div>
+
+    <!-- Movie 5 -->
+    <div class="movie">
+      <img src="images (5).jpeg" alt="Interstellar">
+      <h2>Interstellar</h2>
+      <p><strong>Year:</strong> 2014</p>
+      <p><strong>Type:</strong> Adventure, Drama, Sci-Fi</p>
+      <p>A group of explorers travel through a wormhole in space to ensure humanity's survival as Earth faces environmental collapse.</p>
+    </div>
+
+  </div>
+      <a href="index.html"><button>Back</button></a>
+</body>
+</html>

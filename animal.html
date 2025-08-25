@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animals</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: pink;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .animals {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .animal {
+      padding: 15px;
+      text-align: center;
+    }
+    .animal img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .animal h2 {
+      margin: 10px 0 5px;
+      color: #444;
+    }
+    .animal p {
+      margin: 5px 0;
+      color: #666;
+      font-size: 14px;
+    }
+    
+    /* Center only the button */
+a {
+  display: flex;
+  justify-content: center;   /* Center horizontally */
+  text-decoration: none;
+  margin-top: 20px;          /* Optional spacing from top */
+}
+
+/* Button styling */
+a button {
+  background-color: #4CAF50; 
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+a button:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+  </style>
+</head>
+<body>
+  <h1>Animal Collection</h1>
+  <div class="animals">
+
+    <!-- Animal 1 -->
+    <div class="animal">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg" alt="Lion">
+      <h2>Lion</h2>
+      <p><strong>Food:</strong> Meat (Carnivore)</p>
+      <p><strong>Place:</strong> Grasslands, Savannas (Africa, India)</p>
+      <p>The lion is known as the "king of the jungle." They live in groups called prides and are powerful hunters.</p>
+    </div>
+
+    <!-- Animal 2 -->
+    <div class="animal">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Giraffe_standing.jpg" alt="Giraffe">
+      <h2>Giraffe</h2>
+      <p><strong>Food:</strong> Leaves, fruits (Herbivore)</p>
+      <p><strong>Place:</strong> African savannas and woodlands</p>
+      <p>The giraffe is the tallest animal in the world, using its long neck to eat leaves from tall trees.</p>
+    </div>
+
+    <!-- Animal 3 -->
+    <div class="animal">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/37/African_Bush_Elephant.jpg" alt="Elephant">
+      <h2>Elephant</h2>
+      <p><strong>Food:</strong> Grass, fruits, bark (Herbivore)</p>
+      <p><strong>Place:</strong> Forests and grasslands (Africa, Asia)</p>
+      <p>Elephants are the largest land animals. They are intelligent, social, and known for their trunks and tusks.</p>
+    </div>
+
+    <!-- Animal 4 -->
+    <div class="animal">
+      <img src="6aofsvaglm_Medium_WW226365.jpg" alt="Tiger">
+      <h2>Tiger</h2>
+      <p><strong>Food:</strong> Meat (Carnivore)</p>
+      <p><strong>Place:</strong> Forests (Asia, mainly India)</p>
+      <p>Tigers are solitary hunters and the largest members of the cat family. They are known for their orange coats with black stripes.</p>
+    </div>
+
+    <!-- Animal 5 -->
+    <div class="animal">
+      <img src="Grosser_Panda.jpeg" alt="Panda">
+      <h2>Giant Panda</h2>
+      <p><strong>Food:</strong> Bamboo (Herbivore)</p>
+      <p><strong>Place:</strong> Mountain forests (China)</p>
+      <p>The giant panda is famous for its black-and-white fur. Although they eat bamboo mostly, they sometimes eat small animals.</p>
+    </div>
+
+  </div>
+  <a href="index.html"><button>Back</button></a>
+</body>
+</html>
